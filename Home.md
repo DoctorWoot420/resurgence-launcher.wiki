@@ -1,6 +1,9 @@
 Not a real wiki, just a roadmap:
 
 TBD
+* Make bh config updates easier to consume
+** Should we include as a patch update?
+** Secondary button on main screen that shows when update is available?
 * Clean up logging statements, verify proper debug mode
 * Handle when game/d2.exe is removed after setup
 * See if there is any detection we can do around missing c++ runtime
